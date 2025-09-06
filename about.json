@@ -1,0 +1,9 @@
+{
+  "name": "نوٹو اور گلزار فونٹ",
+  "about_url": "https://github.com/mfgbhatti/NotoGulzar",
+  "license_url": "https://github.com/mfgbhatti/NotoGulzar/blob/main/LICENSE",
+  "assets": {
+    "Noto": "assets/Noto.ttf",
+    "Gulzar": "assets/Gulzar.ttf"
+  }
+}
